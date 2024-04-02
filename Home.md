@@ -15,7 +15,7 @@ Hoi da chammer sini ideeä hänäschribä, mir machets denn spöter weg
 - [boids sim](https://en.m.wikipedia.org/wiki/Boids)
 
 #### Games
-- arcade games ([asteroids](https://freeasteroids.org/), pacman, tetris, eigenes arcade-like etc)
+- arcade games ([asteroids](https://freeasteroids.org/), pacman, tetris, Tomb of the mask, eigenes arcade-like etc)
 - tower defence
 - Minecraft java mod?
 
